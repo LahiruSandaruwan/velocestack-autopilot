@@ -215,16 +215,6 @@
  },
  "history": [
   {
-   "id": "20261019-0107-tool",
-   "type": "tool",
-   "headline": "Carrd: Build a simple one-page website",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261019-1744-freebie",
    "type": "freebie",
    "headline": "Decode marketing terms: Clarity for your business.",
@@ -1413,7 +1403,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261129-0343-tool",
+   "type": "tool",
+   "headline": "Google Analytics: Understand your website visitors.",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261129-0343-tool"
+ "pending": null
 }
