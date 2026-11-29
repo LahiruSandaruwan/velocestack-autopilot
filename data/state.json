@@ -217,16 +217,6 @@
  },
  "history": [
   {
-   "id": "20261019-2057-tip",
-   "type": "tip",
-   "headline": "Repurpose Your Best Content",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261020-0141-term",
    "type": "term",
    "headline": "What's Your Value Proposition?",
@@ -1415,7 +1405,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261129-2245-tip",
+   "type": "tip",
+   "headline": "Set Up a Welcome Email Sequence",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261129-2245-tip"
+ "pending": null
 }
