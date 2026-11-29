@@ -216,16 +216,6 @@
  },
  "history": [
   {
-   "id": "20261019-1744-freebie",
-   "type": "freebie",
-   "headline": "Decode marketing terms: Clarity for your business.",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261019-2057-tip",
    "type": "tip",
    "headline": "Repurpose Your Best Content",
@@ -1414,7 +1404,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261129-1937-freebie",
+   "type": "freebie",
+   "headline": "Boost your marketing, no budget needed!",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261129-1937-freebie"
+ "pending": null
 }
