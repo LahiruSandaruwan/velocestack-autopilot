@@ -218,16 +218,6 @@
  },
  "history": [
   {
-   "id": "20261020-0141-term",
-   "type": "term",
-   "headline": "What's Your Value Proposition?",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261020-1555-freebie",
    "type": "freebie",
    "headline": "Free: 101 Free Online Marketing Tools",
@@ -1416,7 +1406,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261130-0412-freebie",
+   "type": "freebie",
+   "headline": "Make your emails better, step by step.",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261130-0412-freebie"
+ "pending": null
 }
