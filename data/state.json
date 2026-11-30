@@ -1,5 +1,5 @@
 {
- "counter": 197,
+ "counter": 198,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -206,12 +206,13 @@
    "creator-marketing-tools-free",
    "email-tactics-21",
    "marketing-terms-made-simple",
-   "marketing-tools-zero-cost"
+   "marketing-tools-zero-cost",
+   "email-tips-21"
   ]
  },
  "promoted": {
   "prod:flyer-brochure-template-bundle-100-flyers-brochures-600-psd-banners-for-small-business-marketing": 1,
-  "guide:email": 23,
+  "guide:email": 24,
   "guide:dictionary": 23,
   "guide:tools": 23
  },
@@ -1417,5 +1418,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261130-0412-freebie"
 }
