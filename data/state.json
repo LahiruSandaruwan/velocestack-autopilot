@@ -219,16 +219,6 @@
  },
  "history": [
   {
-   "id": "20261020-1555-freebie",
-   "type": "freebie",
-   "headline": "Free: 101 Free Online Marketing Tools",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261020-1959-tool",
    "type": "tool",
    "headline": "Loom: Quick Videos for Clear Communication",
@@ -1417,7 +1407,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261201-0022-term",
+   "type": "term",
+   "headline": "What is Bounce Rate?",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261201-0022-term"
+ "pending": null
 }
