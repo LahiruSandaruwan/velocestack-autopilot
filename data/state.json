@@ -1,5 +1,5 @@
 {
- "counter": 199,
+ "counter": 200,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -136,7 +136,8 @@
    "hotjar-website-insights",
    "keywords-everywhere-keyword-research",
    "pixlr-image-editing",
-   "google-analytics-website-insights"
+   "google-analytics-website-insights",
+   "mailchimp-email-marketing"
   ],
   "freebie": [
    "guide-email746",
@@ -1419,5 +1420,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261201-0636-tool"
 }
