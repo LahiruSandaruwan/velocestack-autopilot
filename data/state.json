@@ -1,5 +1,5 @@
 {
- "counter": 198,
+ "counter": 199,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -91,7 +91,8 @@
    "ab-test",
    "customer-acquisition-cost",
    "cta",
-   "search-engine-optimization"
+   "search-engine-optimization",
+   "bounce-rate"
   ],
   "tool": [
    "google-analytics-traffic",
@@ -1418,5 +1419,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261201-0022-term"
 }
