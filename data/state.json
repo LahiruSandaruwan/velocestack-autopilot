@@ -221,16 +221,6 @@
  },
  "history": [
   {
-   "id": "20261021-0128-tip",
-   "type": "tip",
-   "headline": "Use a Clear Sender Name",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261021-1607-freebie",
    "type": "freebie",
    "headline": "Make your emails work harder, simply.",
@@ -1419,7 +1409,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261201-1142-freebie",
+   "type": "freebie",
+   "headline": "Cut Through Marketing Jargon. Get Clear Answers Now.",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261201-1142-freebie"
+ "pending": null
 }
