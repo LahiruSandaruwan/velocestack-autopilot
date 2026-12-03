@@ -227,16 +227,6 @@
  },
  "history": [
   {
-   "id": "20261022-1953-tip",
-   "type": "tip",
-   "headline": "Use a P.S. for an extra punch",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261023-0131-freebie",
    "type": "freebie",
    "headline": "Cut costs: 101 free tools for online marketing.",
@@ -1425,7 +1415,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261203-2211-freebie",
+   "type": "freebie",
+   "headline": "Free: 21 Email Marketing Hacks",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261203-2211-freebie"
+ "pending": null
 }
