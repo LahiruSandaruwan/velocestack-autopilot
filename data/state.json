@@ -1,5 +1,5 @@
 {
- "counter": 204,
+ "counter": 205,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -139,7 +139,8 @@
    "keywords-everywhere-keyword-research",
    "pixlr-image-editing",
    "google-analytics-website-insights",
-   "mailchimp-email-marketing"
+   "mailchimp-email-marketing",
+   "canva-graphic-design"
   ],
   "freebie": [
    "guide-email746",
@@ -1424,5 +1425,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261203-1349-tool"
 }
