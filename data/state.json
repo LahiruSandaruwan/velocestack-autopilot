@@ -230,16 +230,6 @@
  },
  "history": [
   {
-   "id": "20261023-1956-tool",
-   "type": "tool",
-   "headline": "Unsplash: Free High-Quality Stock Photos",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261024-0132-freebie",
    "type": "freebie",
    "headline": "Simple email tweaks for better connections",
@@ -1428,7 +1418,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261204-2312-freebie",
+   "type": "freebie",
+   "headline": "Understand online marketing lingo",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261204-2312-freebie"
+ "pending": null
 }
