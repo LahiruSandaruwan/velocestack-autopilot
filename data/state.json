@@ -231,16 +231,6 @@
  },
  "history": [
   {
-   "id": "20261024-0132-freebie",
-   "type": "freebie",
-   "headline": "Simple email tweaks for better connections",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261024-1451-tip",
    "type": "tip",
    "headline": "Send plain-text emails sometimes.",
@@ -1429,7 +1419,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261205-0421-tip",
+   "type": "tip",
+   "headline": "Add alt text to images",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261205-0421-tip"
+ "pending": null
 }
