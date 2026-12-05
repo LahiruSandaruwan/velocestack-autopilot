@@ -233,16 +233,6 @@
  },
  "history": [
   {
-   "id": "20261024-1842-term",
-   "type": "term",
-   "headline": "Customer Lifetime Value (CLV)",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261025-0105-freebie",
    "type": "freebie",
    "headline": "Finally understand internet marketing terms.",
@@ -1431,7 +1421,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261205-2242-term",
+   "type": "term",
+   "headline": "Content Calendar",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261205-2242-term"
+ "pending": null
 }
