@@ -1,5 +1,5 @@
 {
- "counter": 215,
+ "counter": 216,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -47,7 +47,8 @@
    "send-welcome-sequence",
    "segment-your-audience",
    "one-email-one-goal",
-   "include-alt-text"
+   "include-alt-text",
+   "test-links-before-sending"
   ],
   "product": [
    "small-business-marketing-kit"
@@ -1435,5 +1436,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261206-2252-tip"
 }
