@@ -234,16 +234,6 @@
  },
  "history": [
   {
-   "id": "20261025-0105-freebie",
-   "type": "freebie",
-   "headline": "Finally understand internet marketing terms.",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261025-1506-tool",
    "type": "tool",
    "headline": "Bitly: Shorten & Track Your Links",
@@ -1432,7 +1422,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261206-0354-tool",
+   "type": "tool",
+   "headline": "MailerLite: Email Marketing",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261206-0354-tool"
+ "pending": null
 }
