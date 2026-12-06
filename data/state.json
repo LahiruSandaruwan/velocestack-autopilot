@@ -236,16 +236,6 @@
  },
  "history": [
   {
-   "id": "20261025-1852-tip",
-   "type": "tip",
-   "headline": "Check Your Email Campaign Results",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261026-1742-term",
    "type": "term",
    "headline": "Brand Awareness",
@@ -1434,7 +1424,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261206-2252-tip",
+   "type": "tip",
+   "headline": "Test every link before you send",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261206-2252-tip"
+ "pending": null
 }
