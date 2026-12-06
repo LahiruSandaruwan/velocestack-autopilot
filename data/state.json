@@ -235,16 +235,6 @@
  },
  "history": [
   {
-   "id": "20261025-1506-tool",
-   "type": "tool",
-   "headline": "Bitly: Shorten & Track Your Links",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261025-1852-tip",
    "type": "tip",
    "headline": "Check Your Email Campaign Results",
@@ -1433,7 +1423,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261206-1933-freebie",
+   "type": "freebie",
+   "headline": "Make your emails better one step at a time",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261206-1933-freebie"
+ "pending": null
 }
