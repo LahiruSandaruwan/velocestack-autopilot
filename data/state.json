@@ -238,16 +238,6 @@
  },
  "history": [
   {
-   "id": "20261027-0204-tool",
-   "type": "tool",
-   "headline": "Photopea: free editor",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261027-1655-freebie",
    "type": "freebie",
    "headline": "Simplify Your Emails: 21 Practical Tactics",
@@ -1436,7 +1426,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261208-0051-freebie",
+   "type": "freebie",
+   "headline": "Understand online marketing lingo",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261208-0051-freebie"
+ "pending": null
 }
