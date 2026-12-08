@@ -239,16 +239,6 @@
  },
  "history": [
   {
-   "id": "20261027-1655-freebie",
-   "type": "freebie",
-   "headline": "Simplify Your Emails: 21 Practical Tactics",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261027-2036-tip",
    "type": "tip",
    "headline": "Proofread Every Email",
@@ -1437,7 +1427,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261208-0455-tool",
+   "type": "tool",
+   "headline": "Mailchimp: Email Marketing",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261208-0455-tool"
+ "pending": null
 }
