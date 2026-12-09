@@ -1,5 +1,5 @@
 {
- "counter": 222,
+ "counter": 223,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -151,6 +151,7 @@
    "canva-graphic-design",
    "google-analytics",
    "mailerlite-email-marketing",
+   "mailchimp-email-marketing",
    "mailchimp-email-marketing"
   ],
   "freebie": [
@@ -1442,5 +1443,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261209-0741-tool"
 }
