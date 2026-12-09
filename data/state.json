@@ -243,16 +243,6 @@
  },
  "history": [
   {
-   "id": "20261028-2057-tool",
-   "type": "tool",
-   "headline": "Google Business Profile: Get Found Locally",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261029-0224-freebie",
    "type": "freebie",
    "headline": "Grow your online presence with 101 free tools.",
@@ -1441,7 +1431,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261209-0741-tool",
+   "type": "tool",
+   "headline": "Mailchimp for email marketing",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261209-0741-tool"
+ "pending": null
 }
