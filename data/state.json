@@ -245,16 +245,6 @@
  },
  "history": [
   {
-   "id": "20261029-1737-tip",
-   "type": "tip",
-   "headline": "Focus on Benefits, Not Just Features",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261029-2105-term",
    "type": "term",
    "headline": "What is User-Generated Content (UGC)?",
@@ -1443,7 +1433,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261210-0618-tip",
+   "type": "tip",
+   "headline": "Tell readers what to do next",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261210-0618-tip"
+ "pending": null
 }
