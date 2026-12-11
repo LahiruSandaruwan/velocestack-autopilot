@@ -247,16 +247,6 @@
  },
  "history": [
   {
-   "id": "20261030-0230-freebie",
-   "type": "freebie",
-   "headline": "Make your emails work smarter, not harder.",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261030-1716-tool",
    "type": "tool",
    "headline": "StreamYard: Go Live with Professional Streams",
@@ -1445,7 +1435,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261211-0439-term",
+   "type": "term",
+   "headline": "Bounce Rate",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261211-0439-term"
+ "pending": null
 }
