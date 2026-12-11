@@ -249,16 +249,6 @@
  },
  "history": [
   {
-   "id": "20261030-2039-tip",
-   "type": "tip",
-   "headline": "Encourage Replies to Your Emails",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261031-0217-freebie",
    "type": "freebie",
    "headline": "Confused by marketing jargon? Get clear now!",
@@ -1447,7 +1437,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261211-1203-freebie",
+   "type": "freebie",
+   "headline": "Build your business without spending money",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261211-1203-freebie"
+ "pending": null
 }
