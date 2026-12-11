@@ -248,16 +248,6 @@
  },
  "history": [
   {
-   "id": "20261030-1716-tool",
-   "type": "tool",
-   "headline": "StreamYard: Go Live with Professional Streams",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261030-2039-tip",
    "type": "tip",
    "headline": "Encourage Replies to Your Emails",
@@ -1446,7 +1436,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261211-0806-tool",
+   "type": "tool",
+   "headline": "MailerLite email marketing",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261211-0806-tool"
+ "pending": null
 }
