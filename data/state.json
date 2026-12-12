@@ -251,16 +251,6 @@
  },
  "history": [
   {
-   "id": "20261031-1623-term",
-   "type": "term",
-   "headline": "Unique Selling Proposition (USP)",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261031-1958-tool",
    "type": "tool",
    "headline": "Zoom: Easy video meetings & calls",
@@ -1449,7 +1439,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261212-0814-term",
+   "type": "term",
+   "headline": "Call to action",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261212-0814-term"
+ "pending": null
 }
