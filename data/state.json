@@ -250,16 +250,6 @@
  },
  "history": [
   {
-   "id": "20261031-0217-freebie",
-   "type": "freebie",
-   "headline": "Confused by marketing jargon? Get clear now!",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261031-1623-term",
    "type": "term",
    "headline": "Unique Selling Proposition (USP)",
@@ -1448,7 +1438,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261212-0428-tip",
+   "type": "tip",
+   "headline": "Tell them what to expect",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261212-0428-tip"
+ "pending": null
 }
