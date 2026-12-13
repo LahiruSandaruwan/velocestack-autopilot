@@ -254,16 +254,6 @@
  },
  "history": [
   {
-   "id": "20261101-1717-tip",
-   "type": "tip",
-   "headline": "Offer something just for subscribers",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261101-2025-freebie",
    "type": "freebie",
    "headline": "Make email marketing work better for you.",
@@ -1452,7 +1442,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261213-0621-tip",
+   "type": "tip",
+   "headline": "Share a buyer review",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261213-0621-tip"
+ "pending": null
 }
