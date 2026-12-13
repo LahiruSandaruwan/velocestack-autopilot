@@ -253,16 +253,6 @@
  },
  "history": [
   {
-   "id": "20261101-0206-freebie",
-   "type": "freebie",
-   "headline": "Grow your business with 101 free marketing tools",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261101-1717-tip",
    "type": "tip",
    "headline": "Offer something just for subscribers",
@@ -1451,7 +1441,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261213-0319-tool",
+   "type": "tool",
+   "headline": "Buffer: Schedule your social posts",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261213-0319-tool"
+ "pending": null
 }
