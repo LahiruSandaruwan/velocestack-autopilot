@@ -256,16 +256,6 @@
  },
  "history": [
   {
-   "id": "20261102-0222-term",
-   "type": "term",
-   "headline": "Click-Through Rate (CTR)",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261102-2102-tool",
    "type": "tool",
    "headline": "Google Search Console",
@@ -1454,7 +1444,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261214-0244-term",
+   "type": "term",
+   "headline": "Lead Magnet",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261214-0244-term"
+ "pending": null
 }
