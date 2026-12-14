@@ -257,16 +257,6 @@
  },
  "history": [
   {
-   "id": "20261102-2102-tool",
-   "type": "tool",
-   "headline": "Google Search Console",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261102-2323-freebie",
    "type": "freebie",
    "headline": "Clear up marketing confusion with our FREE guide.",
@@ -1455,7 +1445,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261214-0616-tool",
+   "type": "tool",
+   "headline": "MailerLite email marketing",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261214-0616-tool"
+ "pending": null
 }
