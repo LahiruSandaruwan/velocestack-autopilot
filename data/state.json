@@ -260,16 +260,6 @@
  },
  "history": [
   {
-   "id": "20261103-1848-term",
-   "type": "term",
-   "headline": "Engagement Rate",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261103-2143-freebie",
    "type": "freebie",
    "headline": "Your free toolkit: 101 marketing tools for creators",
@@ -1458,7 +1448,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261215-1238-freebie",
+   "type": "freebie",
+   "headline": "Free: 21 Email Marketing Hacks",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261215-1238-freebie"
+ "pending": null
 }
