@@ -261,16 +261,6 @@
  },
  "history": [
   {
-   "id": "20261103-2143-freebie",
-   "type": "freebie",
-   "headline": "Your free toolkit: 101 marketing tools for creators",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261104-0304-tool",
    "type": "tool",
    "headline": "Figma: Design Graphics with Your Team in Real Time",
@@ -1459,7 +1449,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261215-1643-term",
+   "type": "term",
+   "headline": "A/B test",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261215-1643-term"
+ "pending": null
 }
