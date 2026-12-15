@@ -259,16 +259,6 @@
  },
  "history": [
   {
-   "id": "20261103-0400-tip",
-   "type": "tip",
-   "headline": "Resend to Non-Openers",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261103-1848-term",
    "type": "term",
    "headline": "Engagement Rate",
@@ -1457,7 +1447,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261215-0854-tip",
+   "type": "tip",
+   "headline": "Keep your paragraphs short",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261215-0854-tip"
+ "pending": null
 }
