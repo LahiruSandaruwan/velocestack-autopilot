@@ -263,16 +263,6 @@
  },
  "history": [
   {
-   "id": "20261104-1854-tip",
-   "type": "tip",
-   "headline": "Show Them What Others Love",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261104-2152-freebie",
    "type": "freebie",
    "headline": "Make your emails work better, simply.",
@@ -1461,7 +1451,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261216-0741-freebie",
+   "type": "freebie",
+   "headline": "Understand online marketing terms",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261216-0741-freebie"
+ "pending": null
 }
