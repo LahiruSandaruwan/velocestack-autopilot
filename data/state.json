@@ -265,16 +265,6 @@
  },
  "history": [
   {
-   "id": "20261104-2152-freebie",
-   "type": "freebie",
-   "headline": "Make your emails work better, simply.",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261105-0326-term",
    "type": "term",
    "headline": "Evergreen Content: Always Fresh for Your Audience",
@@ -1463,7 +1453,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261216-2032-term",
+   "type": "term",
+   "headline": "Lead Generation",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261216-2032-term"
+ "pending": null
 }
