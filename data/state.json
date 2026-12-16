@@ -266,16 +266,6 @@
  },
  "history": [
   {
-   "id": "20261105-0326-term",
-   "type": "term",
-   "headline": "Evergreen Content: Always Fresh for Your Audience",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261105-2155-tool",
    "type": "tool",
    "headline": "Zapier: Connect your apps, automate tasks",
@@ -1464,7 +1454,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261216-2300-freebie",
+   "type": "freebie",
+   "headline": "Free: 101 Free Online Marketing Tools",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261216-2300-freebie"
+ "pending": null
 }
