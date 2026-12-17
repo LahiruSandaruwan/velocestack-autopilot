@@ -269,16 +269,6 @@
  },
  "history": [
   {
-   "id": "20261106-1825-tip",
-   "type": "tip",
-   "headline": "Automate Your Abandoned Cart Emails",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261106-2131-freebie",
    "type": "freebie",
    "headline": "Your Free Marketing Toolkit: 101 Tools for Creators",
@@ -1467,7 +1457,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261217-2025-freebie",
+   "type": "freebie",
+   "headline": "Free: 21 Email Marketing Hacks",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261217-2025-freebie"
+ "pending": null
 }
