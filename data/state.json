@@ -1,5 +1,5 @@
 {
- "counter": 246,
+ "counter": 247,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -165,6 +165,7 @@
    "mailchimp-email-marketing",
    "mailerlite-email-marketing",
    "buffer-social-media-scheduling",
+   "mailerlite-email-marketing",
    "mailerlite-email-marketing",
    "mailerlite-email-marketing"
   ],
@@ -1466,5 +1467,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261217-0311-tool"
 }
