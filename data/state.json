@@ -267,16 +267,6 @@
  },
  "history": [
   {
-   "id": "20261105-2155-tool",
-   "type": "tool",
-   "headline": "Zapier: Connect your apps, automate tasks",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261106-0321-freebie",
    "type": "freebie",
    "headline": "Get clear on marketing words, A to Z.",
@@ -1465,7 +1455,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261217-0311-tool",
+   "type": "tool",
+   "headline": "MailerLite: Send emails",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261217-0311-tool"
+ "pending": null
 }
