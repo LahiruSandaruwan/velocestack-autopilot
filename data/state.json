@@ -268,16 +268,6 @@
  },
  "history": [
   {
-   "id": "20261106-0321-freebie",
-   "type": "freebie",
-   "headline": "Get clear on marketing words, A to Z.",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261106-1825-tip",
    "type": "tip",
    "headline": "Automate Your Abandoned Cart Emails",
@@ -1466,7 +1456,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261217-1726-tip",
+   "type": "tip",
+   "headline": "Make every email about the reader",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261217-1726-tip"
+ "pending": null
 }
