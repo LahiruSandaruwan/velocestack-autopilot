@@ -272,16 +272,6 @@
  },
  "history": [
   {
-   "id": "20261107-1705-tool",
-   "type": "tool",
-   "headline": "Discord: Build Your Creator Community",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261107-2003-freebie",
    "type": "freebie",
    "headline": "Ready for simpler emails? Get 21 practical hacks.",
@@ -1470,7 +1460,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261218-2029-freebie",
+   "type": "freebie",
+   "headline": "Understand online marketing terms",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261218-2029-freebie"
+ "pending": null
 }
