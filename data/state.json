@@ -271,16 +271,6 @@
  },
  "history": [
   {
-   "id": "20261107-0247-term",
-   "type": "term",
-   "headline": "Influencer Marketing",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261107-1705-tool",
    "type": "tool",
    "headline": "Discord: Build Your Creator Community",
@@ -1469,7 +1459,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261218-1701-tool",
+   "type": "tool",
+   "headline": "Audacity: Free Audio Editing",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261218-1701-tool"
+ "pending": null
 }
