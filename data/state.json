@@ -1,5 +1,5 @@
 {
- "counter": 250,
+ "counter": 251,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -169,7 +169,8 @@
    "buffer-social-media-scheduling",
    "mailerlite-email-marketing",
    "mailerlite-email-marketing",
-   "mailerlite-email-marketing"
+   "mailerlite-email-marketing",
+   "audacity-audio-editing"
   ],
   "freebie": [
    "guide-email746",
@@ -1470,5 +1471,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261218-1701-tool"
 }
