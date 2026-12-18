@@ -270,16 +270,6 @@
  },
  "history": [
   {
-   "id": "20261106-2131-freebie",
-   "type": "freebie",
-   "headline": "Your Free Marketing Toolkit: 101 Tools for Creators",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261107-0247-term",
    "type": "term",
    "headline": "Influencer Marketing",
@@ -1468,7 +1458,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261218-0204-term",
+   "type": "term",
+   "headline": "Lead scoring",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261218-0204-term"
+ "pending": null
 }
