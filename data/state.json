@@ -275,16 +275,6 @@
  },
  "history": [
   {
-   "id": "20261108-1717-term",
-   "type": "term",
-   "headline": "Understand Your Competition",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261108-2024-freebie",
    "type": "freebie",
    "headline": "Marketing made clear: 102 terms explained.",
@@ -1473,7 +1463,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261219-1941-term",
+   "type": "term",
+   "headline": "Lead magnet",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261219-1941-term"
+ "pending": null
 }
