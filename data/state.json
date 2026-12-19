@@ -274,16 +274,6 @@
  },
  "history": [
   {
-   "id": "20261108-0215-tip",
-   "type": "tip",
-   "headline": "Mix Up Your Email Content",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261108-1717-term",
    "type": "term",
    "headline": "Understand Your Competition",
@@ -1472,7 +1462,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261219-1606-freebie",
+   "type": "freebie",
+   "headline": "Find free tools for your business",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261219-1606-freebie"
+ "pending": null
 }
