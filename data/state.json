@@ -273,16 +273,6 @@
  },
  "history": [
   {
-   "id": "20261107-2003-freebie",
-   "type": "freebie",
-   "headline": "Ready for simpler emails? Get 21 practical hacks.",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261108-0215-tip",
    "type": "tip",
    "headline": "Mix Up Your Email Content",
@@ -1471,7 +1461,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261219-0204-tip",
+   "type": "tip",
+   "headline": "Use clear link text",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261219-0204-tip"
+ "pending": null
 }
