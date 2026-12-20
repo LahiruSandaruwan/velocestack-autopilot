@@ -1,5 +1,5 @@
 {
- "counter": 255,
+ "counter": 256,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -172,7 +172,8 @@
    "mailerlite-email-marketing",
    "mailerlite-email-marketing",
    "mailerlite-email-marketing",
-   "audacity-audio-editing"
+   "audacity-audio-editing",
+   "mailchimp-email-marketing"
   ],
   "freebie": [
    "guide-email746",
@@ -1475,5 +1476,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261220-0148-tool"
 }
