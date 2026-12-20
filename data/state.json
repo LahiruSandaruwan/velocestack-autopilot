@@ -277,16 +277,6 @@
  },
  "history": [
   {
-   "id": "20261109-0239-tool",
-   "type": "tool",
-   "headline": "Ubersuggest: Find Keywords for Your Content",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261109-2138-tip",
    "type": "tip",
    "headline": "Share a Quick, Useful Tip",
@@ -1475,7 +1465,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261220-1625-freebie",
+   "type": "freebie",
+   "headline": "Free: 21 Email Marketing Hacks",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261220-1625-freebie"
+ "pending": null
 }
