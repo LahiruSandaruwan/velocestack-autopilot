@@ -278,16 +278,6 @@
  },
  "history": [
   {
-   "id": "20261109-2138-tip",
-   "type": "tip",
-   "headline": "Share a Quick, Useful Tip",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261110-0011-freebie",
    "type": "freebie",
    "headline": "Unlock Free Marketing: 101 Tools for Your Business",
@@ -1476,7 +1466,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261220-2000-tip",
+   "type": "tip",
+   "headline": "Keep your subject lines short",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261220-2000-tip"
+ "pending": null
 }
