@@ -1,5 +1,5 @@
 {
- "counter": 263,
+ "counter": 264,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -119,7 +119,8 @@
    "lead-generation",
    "lead-scoring",
    "lead-magnet",
-   "social-listening"
+   "social-listening",
+   "lead-magnet"
   ],
   "tool": [
    "google-analytics-traffic",
@@ -1483,5 +1484,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261222-2119-term"
 }
