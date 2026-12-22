@@ -283,16 +283,6 @@
  },
  "history": [
   {
-   "id": "20261111-0245-tip",
-   "type": "tip",
-   "headline": "Use a Real Reply-to Email Address",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261111-1853-freebie",
    "type": "freebie",
    "headline": "Get clear on marketing terms, A to Z.",
@@ -1481,7 +1471,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261222-1821-freebie",
+   "type": "freebie",
+   "headline": "Build your business without spending money",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261222-1821-freebie"
+ "pending": null
 }
