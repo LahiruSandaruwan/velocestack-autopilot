@@ -282,16 +282,6 @@
  },
  "history": [
   {
-   "id": "20261110-2145-freebie",
-   "type": "freebie",
-   "headline": "Unlock 21 email marketing hacks, one step at a time",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261111-0245-tip",
    "type": "tip",
    "headline": "Use a Real Reply-to Email Address",
@@ -1480,7 +1470,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261222-0349-tip",
+   "type": "tip",
+   "headline": "Write a helpful preview snippet",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261222-0349-tip"
+ "pending": null
 }
