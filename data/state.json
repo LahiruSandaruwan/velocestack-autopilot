@@ -286,16 +286,6 @@
  },
  "history": [
   {
-   "id": "20261112-0344-tool",
-   "type": "tool",
-   "headline": "CapCut: Simple Video Editing for Creators",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261112-1912-freebie",
    "type": "freebie",
    "headline": "Zero-Budget Marketing? Grab 101 Free Tools Here.",
@@ -1484,7 +1474,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261223-1810-freebie",
+   "type": "freebie",
+   "headline": "Free: 21 Email Marketing Hacks",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261223-1810-freebie"
+ "pending": null
 }
