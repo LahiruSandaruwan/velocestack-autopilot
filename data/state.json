@@ -287,16 +287,6 @@
  },
  "history": [
   {
-   "id": "20261112-1912-freebie",
-   "type": "freebie",
-   "headline": "Zero-Budget Marketing? Grab 101 Free Tools Here.",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261112-2213-tip",
    "type": "tip",
    "headline": "Use headings and bullet points",
@@ -1485,7 +1475,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261223-2111-tip",
+   "type": "tip",
+   "headline": "Match your brand colors",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261223-2111-tip"
+ "pending": null
 }
