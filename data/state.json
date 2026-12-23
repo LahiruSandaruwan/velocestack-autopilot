@@ -285,16 +285,6 @@
  },
  "history": [
   {
-   "id": "20261111-2235-term",
-   "type": "term",
-   "headline": "Marketing Funnel Explained",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261112-0344-tool",
    "type": "tool",
    "headline": "CapCut: Simple Video Editing for Creators",
@@ -1483,7 +1473,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261223-0319-tool",
+   "type": "tool",
+   "headline": "MailerLite: Send emails and newsletters",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261223-0319-tool"
+ "pending": null
 }
