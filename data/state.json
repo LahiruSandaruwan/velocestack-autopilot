@@ -290,16 +290,6 @@
  },
  "history": [
   {
-   "id": "20261113-1844-freebie",
-   "type": "freebie",
-   "headline": "Unlock 21 simple ways to improve your emails.",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261113-2155-tool",
    "type": "tool",
    "headline": "ScreenPal: Easy Screen Recording",
@@ -1488,7 +1478,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261224-2119-tool",
+   "type": "tool",
+   "headline": "Loom records your screen and camera",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261224-2119-tool"
+ "pending": null
 }
