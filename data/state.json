@@ -292,16 +292,6 @@
  },
  "history": [
   {
-   "id": "20261114-0300-tip",
-   "type": "tip",
-   "headline": "Say Thank You Often",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261114-1725-freebie",
    "type": "freebie",
    "headline": "Understand Marketing Terms, A to Z",
@@ -1490,7 +1480,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261225-1757-tip",
+   "type": "tip",
+   "headline": "Design for mobile screens",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261225-1757-tip"
+ "pending": null
 }
