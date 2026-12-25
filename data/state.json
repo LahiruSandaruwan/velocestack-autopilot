@@ -293,16 +293,6 @@
  },
  "history": [
   {
-   "id": "20261114-1725-freebie",
-   "type": "freebie",
-   "headline": "Understand Marketing Terms, A to Z",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261114-2041-term",
    "type": "term",
    "headline": "What's a KPI?",
@@ -1491,7 +1481,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261225-2117-term",
+   "type": "term",
+   "headline": "Lead nurturing",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261225-2117-term"
+ "pending": null
 }
