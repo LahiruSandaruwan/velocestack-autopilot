@@ -295,16 +295,6 @@
  },
  "history": [
   {
-   "id": "20261115-0234-tool",
-   "type": "tool",
-   "headline": "Jotform: Build Forms & Surveys Easily",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261115-1758-freebie",
    "type": "freebie",
    "headline": "Market your business with 101 free online tools",
@@ -1493,7 +1483,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261226-1713-tool",
+   "type": "tool",
+   "headline": "A free email tool",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261226-1713-tool"
+ "pending": null
 }
