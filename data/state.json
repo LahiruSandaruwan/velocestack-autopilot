@@ -294,16 +294,6 @@
  },
  "history": [
   {
-   "id": "20261114-2041-term",
-   "type": "term",
-   "headline": "What's a KPI?",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261115-0234-tool",
    "type": "tool",
    "headline": "Jotform: Build Forms & Surveys Easily",
@@ -1492,7 +1482,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261226-0252-freebie",
+   "type": "freebie",
+   "headline": "Make your emails easier to write",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261226-0252-freebie"
+ "pending": null
 }
