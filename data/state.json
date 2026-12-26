@@ -296,16 +296,6 @@
  },
  "history": [
   {
-   "id": "20261115-1758-freebie",
-   "type": "freebie",
-   "headline": "Market your business with 101 free online tools",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261115-2057-tip",
    "type": "tip",
    "headline": "Give a Sneak Peek of What's Coming",
@@ -1494,7 +1484,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261226-2007-tip",
+   "type": "tip",
+   "headline": "Add a helpful P.S.",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261226-2007-tip"
+ "pending": null
 }
