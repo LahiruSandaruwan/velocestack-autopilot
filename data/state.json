@@ -1,5 +1,5 @@
 {
- "counter": 278,
+ "counter": 279,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -187,7 +187,8 @@
    "notion-workspace-and-notes",
    "mailerlite-email-marketing",
    "loom-video-messages",
-   "mailerlite-free"
+   "mailerlite-free",
+   "calendly-scheduling-tool"
   ],
   "freebie": [
    "guide-email746",
@@ -1498,5 +1499,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261227-2030-tool"
 }
