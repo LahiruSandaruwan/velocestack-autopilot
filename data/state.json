@@ -299,16 +299,6 @@
  },
  "history": [
   {
-   "id": "20261116-2120-term",
-   "type": "term",
-   "headline": "Attract Customers with Inbound Marketing",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261117-0009-tool",
    "type": "tool",
    "headline": "MailerLite: Simple Email Marketing",
@@ -1497,7 +1487,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261227-2030-tool",
+   "type": "tool",
+   "headline": "Calendly: schedule meetings",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261227-2030-tool"
+ "pending": null
 }
