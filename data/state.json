@@ -298,16 +298,6 @@
  },
  "history": [
   {
-   "id": "20261116-0246-freebie",
-   "type": "freebie",
-   "headline": "Make email marketing less of a headache.",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261116-2120-term",
    "type": "term",
    "headline": "Attract Customers with Inbound Marketing",
@@ -1496,7 +1486,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261227-1731-term",
+   "type": "term",
+   "headline": "Lead Capture",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261227-1731-term"
+ "pending": null
 }
