@@ -300,16 +300,6 @@
  },
  "history": [
   {
-   "id": "20261117-0009-tool",
-   "type": "tool",
-   "headline": "MailerLite: Simple Email Marketing",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261117-0501-freebie",
    "type": "freebie",
    "headline": "Marketing terms got you confused? Get clarity.",
@@ -1498,7 +1488,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261228-0245-freebie",
+   "type": "freebie",
+   "headline": "Build your brand without spending money",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261228-0245-freebie"
+ "pending": null
 }
