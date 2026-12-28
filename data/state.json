@@ -301,16 +301,6 @@
  },
  "history": [
   {
-   "id": "20261117-0501-freebie",
-   "type": "freebie",
-   "headline": "Marketing terms got you confused? Get clarity.",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261117-2001-tip",
    "type": "tip",
    "headline": "One email, one goal",
@@ -1499,7 +1489,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261228-2154-tip",
+   "type": "tip",
+   "headline": "Include a plain text version",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261228-2154-tip"
+ "pending": null
 }
