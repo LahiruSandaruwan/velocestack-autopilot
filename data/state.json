@@ -1,5 +1,5 @@
 {
- "counter": 279,
+ "counter": 280,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -288,14 +288,15 @@
    "internet-marketing-terms-explained",
    "guide-tools46",
    "21-email-hacks-for-senders",
-   "internet-marketing-terms-az-free"
+   "internet-marketing-terms-az-free",
+   "zero-budget-marketing-kit-101"
   ]
  },
  "promoted": {
   "prod:flyer-brochure-template-bundle-100-flyers-brochures-600-psd-banners-for-small-business-marketing": 1,
   "guide:email": 33,
   "guide:dictionary": 33,
-  "guide:tools": 32
+  "guide:tools": 33
  },
  "history": [
   {
@@ -1499,5 +1500,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261228-0245-freebie"
 }
