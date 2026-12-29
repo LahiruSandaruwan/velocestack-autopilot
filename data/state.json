@@ -302,16 +302,6 @@
  },
  "history": [
   {
-   "id": "20261117-2001-tip",
-   "type": "tip",
-   "headline": "One email, one goal",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261117-2330-term",
    "type": "term",
    "headline": "Geo-targeting",
@@ -1500,7 +1490,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261229-0039-freebie",
+   "type": "freebie",
+   "headline": "Make your emails better",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261229-0039-freebie"
+ "pending": null
 }
