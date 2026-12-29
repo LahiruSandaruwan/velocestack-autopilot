@@ -303,16 +303,6 @@
  },
  "history": [
   {
-   "id": "20261117-2330-term",
-   "type": "term",
-   "headline": "Geo-targeting",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261118-0413-freebie",
    "type": "freebie",
    "headline": "Free: 101 Free Online Marketing Tools",
@@ -1501,7 +1491,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261229-0443-term",
+   "type": "term",
+   "headline": "Lead Magnet",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261229-0443-term"
+ "pending": null
 }
