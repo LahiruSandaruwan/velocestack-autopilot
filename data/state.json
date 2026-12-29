@@ -304,16 +304,6 @@
  },
  "history": [
   {
-   "id": "20261118-0413-freebie",
-   "type": "freebie",
-   "headline": "Free: 101 Free Online Marketing Tools",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261118-1932-tool",
    "type": "tool",
    "headline": "Tally: Simple, unlimited online forms",
@@ -1502,7 +1492,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261229-1909-tool",
+   "type": "tool",
+   "headline": "Loom screen recorder",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261229-1909-tool"
+ "pending": null
 }
