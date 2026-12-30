@@ -306,16 +306,6 @@
  },
  "history": [
   {
-   "id": "20261118-2300-tip",
-   "type": "tip",
-   "headline": "Clean your list twice a year",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261119-0419-freebie",
    "type": "freebie",
    "headline": "Easy Email Wins: 21 Tactics for Creators",
@@ -1504,7 +1494,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261230-0328-tip",
+   "type": "tip",
+   "headline": "Use a real person's name as the sender",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261230-0328-tip"
+ "pending": null
 }
