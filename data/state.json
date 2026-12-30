@@ -307,16 +307,6 @@
  },
  "history": [
   {
-   "id": "20261119-0419-freebie",
-   "type": "freebie",
-   "headline": "Easy Email Wins: 21 Tactics for Creators",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261119-1941-term",
    "type": "term",
    "headline": "Customer Relationship Management (CRM)",
@@ -1505,7 +1495,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261230-1851-term",
+   "type": "term",
+   "headline": "Lead Qualification",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261230-1851-term"
+ "pending": null
 }
