@@ -1,5 +1,5 @@
 {
- "counter": 288,
+ "counter": 289,
  "used": {
   "tip": [
    "welcome-email-fast",
@@ -193,7 +193,8 @@
    "loom-video-messages",
    "mailerlite-free",
    "calendly-scheduling-tool",
-   "loom-video-messaging"
+   "loom-video-messaging",
+   "mailerlite-email-marketing-tool"
   ],
   "freebie": [
    "guide-email746",
@@ -1508,5 +1509,5 @@
    "errors": {}
   }
  ],
- "pending": null
+ "pending": "20261231-0333-tool"
 }
