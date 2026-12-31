@@ -309,16 +309,6 @@
  },
  "history": [
   {
-   "id": "20261119-2316-tool",
-   "type": "tool",
-   "headline": "Yoast SEO: Optimize Your WordPress Website for Search",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261120-0413-freebie",
    "type": "freebie",
    "headline": "Cut Through Marketing Confusion",
@@ -1507,7 +1497,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261231-0333-tool",
+   "type": "tool",
+   "headline": "MailerLite email marketing",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261231-0333-tool"
+ "pending": null
 }
