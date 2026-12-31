@@ -311,16 +311,6 @@
  },
  "history": [
   {
-   "id": "20261120-0413-freebie",
-   "type": "freebie",
-   "headline": "Cut Through Marketing Confusion",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261120-1915-tip",
    "type": "tip",
    "headline": "Write subject lines like headlines",
@@ -1509,7 +1499,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20261231-2151-freebie",
+   "type": "freebie",
+   "headline": "Make your emails work harder",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20261231-2151-freebie"
+ "pending": null
 }
