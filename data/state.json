@@ -313,16 +313,6 @@
  },
  "history": [
   {
-   "id": "20261120-2235-freebie",
-   "type": "freebie",
-   "headline": "Unlock 101 Free Tools for Your Online Business",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261121-0400-term",
    "type": "term",
    "headline": "Conversion rate",
@@ -1511,7 +1501,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20270101-1901-tool",
+   "type": "tool",
+   "headline": "MailerLite email marketing",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20270101-1901-tool"
+ "pending": null
 }
