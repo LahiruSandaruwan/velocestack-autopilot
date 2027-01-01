@@ -314,16 +314,6 @@
  },
  "history": [
   {
-   "id": "20261121-0400-term",
-   "type": "term",
-   "headline": "Conversion rate",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261121-1813-tool",
    "type": "tool",
    "headline": "ManyChat: Automate Your Messenger Marketing",
@@ -1512,7 +1502,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20270101-2201-freebie",
+   "type": "freebie",
+   "headline": "Understand online marketing terms",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20270101-2201-freebie"
+ "pending": null
 }
