@@ -312,16 +312,6 @@
  },
  "history": [
   {
-   "id": "20261120-1915-tip",
-   "type": "tip",
-   "headline": "Write subject lines like headlines",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261120-2235-freebie",
    "type": "freebie",
    "headline": "Unlock 101 Free Tools for Your Online Business",
@@ -1510,7 +1500,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20270101-0348-term",
+   "type": "term",
+   "headline": "Brand Voice",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20270101-0348-term"
+ "pending": null
 }
