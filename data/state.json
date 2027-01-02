@@ -315,16 +315,6 @@
  },
  "history": [
   {
-   "id": "20261121-1813-tool",
-   "type": "tool",
-   "headline": "ManyChat: Automate Your Messenger Marketing",
-   "mode": "review",
-   "results": {
-    "telegram-review": "sent"
-   },
-   "errors": {}
-  },
-  {
    "id": "20261121-2135-freebie",
    "type": "freebie",
    "headline": "Get more from your emails, one small step at a time",
@@ -1513,7 +1503,17 @@
     "telegram-review": "sent"
    },
    "errors": {}
+  },
+  {
+   "id": "20270102-0320-tip",
+   "type": "tip",
+   "headline": "Break up long text blocks",
+   "mode": "review",
+   "results": {
+    "telegram-review": "sent"
+   },
+   "errors": {}
   }
  ],
- "pending": "20270102-0320-tip"
+ "pending": null
 }
